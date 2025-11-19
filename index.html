@@ -3,377 +3,267 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ReCraft - Transform Waste into Wonder</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <title>ReCraft – Sustainable Upcycling Platform</title>
+
     <style>
-        :root {
-            --primary-color: #4CAF50; /* Green */
-            --secondary-color: #FFC107; /* Amber */
-            --accent-color: #2196F3; /* Blue */
-            --dark-bg: #333;
-            --light-bg: #f4f4f4;
-            --text-color: #333;
-            --light-text: #fff;
-            --gray-text: #666;
-        }
-
         body {
-            font-family: 'Poppins', sans-serif;
             margin: 0;
-            padding: 0;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--light-bg);
+            font-family: Arial, sans-serif;
+            background: #f4f7f6;
         }
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
+        /* Header */
+    header {
+        background: #1b5e20;
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Brand section with logo + text */
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    /* Circular Logo */
+    #logo {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+        border-radius: 50%;    /* makes logo perfectly circular */
+        border: 2px solid white;
+    }
+
+    /* ReCraft text */
+    .brand h1 {
+        font-size: 24px;
+        margin: 0;
+        font-weight: bold;
+    }
+
+
+        /* LOGO PLACEHOLDER */
+        .logo {
+            width: 130px;
+            height: 40px;
+            background: #ffffff55;
+            border: 2px dashed white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
         }
 
-        /* Header & Navigation */
+        nav a {
+            color: white;
+            margin-left: 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a5d6a7;
+        }
+
+        /* Hero */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1600x600?text=Artisan+Working+With+Upcycled+Materials') no-repeat center center/cover;
-            color: var(--light-text);
-            padding: 80px 0;
+            background: linear-gradient(to right, #2e7d32, #4caf50);
+            color: white;
+            padding: 80px 20px;
             text-align: center;
         }
 
-        nav {
+        .hero button {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            background: white;
+            color: #2e7d32;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .hero button:hover {
+            background: #e8f5e9;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Features section */
+        .features {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 0;
-            margin-bottom: 50px;
-        }
-
-        .logo {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 2em;
-            font-weight: bold;
-            color: var(--primary-color);
-        }
-
-        nav ul {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-            display: flex;
-        }
-
-        nav ul li {
-            margin-left: 20px;
-        }
-
-        nav ul li a {
-            color: var(--light-text);
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s ease;
-        }
-
-        nav ul li a:hover {
-            color: var(--primary-color);
-        }
-
-        .hero-content h1 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 3.5em;
-            margin-bottom: 20px;
-            color: var(--light-text);
-        }
-
-        .hero-content p {
-            font-size: 1.3em;
-            margin-bottom: 30px;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-            font-weight: 300;
-        }
-
-        .tagline {
-            font-size: 1.1em;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
             margin-top: 20px;
-            opacity: 0.8;
         }
 
-        .btn {
-            display: inline-block;
-            background: var(--primary-color);
-            color: var(--light-text);
-            padding: 15px 30px;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: 700;
-            transition: background 0.3s ease;
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        /* How it works */
+        .steps {
+            max-width: 600px;
+            margin: auto;
+            text-align: left;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+
+        .steps p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        /* Contact form */
+        form {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            margin: 10px 0;
+            padding: 10px;
+        }
+
+        form button {
+            background: #2e7d32;
+            color: white;
             border: none;
             cursor: pointer;
-            font-size: 1.1em;
+            font-size: 15px;
         }
 
-        .btn:hover {
-            background: #45a049; /* Slightly darker primary */
+        form button:hover {
+            background: #1b5e20;
         }
 
-        .secondary-btn {
-            background: var(--accent-color);
-        }
-
-        .secondary-btn:hover {
-            background: #1e88e5; /* Slightly darker accent */
-        }
-
-        /* Sections */
-        .section {
-            padding: 80px 0;
+        footer {
+            background: #1b1b1b;
+            color: white;
+            padding: 10px;
             text-align: center;
-        }
-
-        .section:nth-of-type(even) {
-            background-color: var(--light-bg);
-        }
-
-        h2 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 2.5em;
-            margin-bottom: 40px;
-            color: var(--dark-bg);
-        }
-
-        /* About Section */
-        .about-grid {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            text-align: left;
-            flex-wrap: wrap; /* Allows wrapping on smaller screens */
-        }
-
-        .about-text {
-            flex: 2;
-        }
-
-        .about-image {
-            flex: 1;
-            min-width: 300px; /* Ensure image doesn't get too small */
-        }
-        .about-image img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        /* Features Section */
-        .features-section {
-            background-color: #fff;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            margin-top: 50px;
-        }
-
-        .feature-item {
-            background: #fff;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-            text-align: center;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .feature-item:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-        }
-
-        .feature-item .icon {
-            font-size: 3em;
-            color: var(--primary-color);
-            margin-bottom: 20px;
-        }
-
-        .feature-item h3 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.5em;
-            margin-bottom: 15px;
-            color: var(--dark-bg);
-        }
-
-        .feature-item p {
-            font-size: 0.95em;
-            color: var(--gray-text);
-        }
-
-        /* Call to Action Section */
-        .cta-section {
-            background-color: var(--primary-color);
-            color: var(--light-text);
-            padding: 60px 0;
-        }
-
-        .cta-section h2 {
-            color: var(--light-text);
-            margin-bottom: 20px;
-        }
-
-        .cta-section p {
-            font-size: 1.2em;
-            margin-bottom: 40px;
-        }
-
-        /* Footer */
-        .footer {
-            background-color: var(--dark-bg);
-            color: var(--light-text);
-            padding: 40px 0;
-            text-align: center;
-            font-size: 0.9em;
-        }
-
-        .social-links {
-            margin-bottom: 20px;
-        }
-
-        .social-links img {
-            width: 28px;
-            height: 28px;
-            margin: 0 10px;
-            transition: transform 0.3s ease;
-        }
-
-        .social-links img:hover {
-            transform: translateY(-5px);
-        }
-
-        .footer p {
-            opacity: 0.7;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .hero-content h1 {
-                font-size: 2.5em;
-            }
-            .hero-content p {
-                font-size: 1em;
-            }
-            nav {
-                flex-direction: column;
-            }
-            nav ul {
-                margin-top: 20px;
-            }
-            nav ul li {
-                margin: 0 10px;
-            }
-            .about-grid {
-                flex-direction: column;
-            }
-            .about-text, .about-image {
-                flex: none; /* Remove flex sizing on smaller screens */
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero-content h1 {
-                font-size: 2em;
-            }
-            .btn {
-                padding: 12px 25px;
-                font-size: 1em;
-            }
-            h2 {
-                font-size: 1.8em;
-            }
+            margin-top: 30px;
         }
     </style>
 </head>
+
 <body>
-    <header class="hero">
-        <div class="container">
-            <nav>
-                <div class="logo">ReCraft</div>
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="hero-content">
-                <h1>Unlock Creativity. Zero Waste.</h1>
-                <p><strong>Your single integrated app connecting waste generators with artisans for a circular economy.</strong></p>
-                <button class="btn primary-btn">Download ReCraft Now!</button>
-                <p class="tagline">Empowering creators, reducing landfill waste.</p>
-            </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="brand">
+            <!-- PLACE YOUR LOGO LINK HERE -->
+            <img id="logo" src="https://i.ibb.co/VYnvCGwt/solveIT.png" alt="ReCraft Logo">
+
+            <h1>ReCraft</h1>
         </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
 
-    <section id="about" class="section about-section">
-        <div class="container">
-            <h2>Our Solution: A Circular Economy in Your Hands</h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>ReCraft is the revolutionary mobile app that bridges the gap between those with usable 'waste' materials and talented artisans looking for unique supplies. Imagine transforming textile scraps, discarded wood, or even plastic packaging into stunning new creations.</p>
-                    <p>We empower traditional and contemporary artisans to source sustainable materials easily, reducing their costs and environmental footprint. Join our movement to make crafting truly sustainable!</p>
-                </div>
-                <div class="about-image">
-                    <img src="https://via.placeholder.com/400x300?text=Circular+Economy+Diagram" alt="Circular Economy Diagram">
-                </div>
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <h1>ReCraft</h1>
+        <p>Connecting Waste Generators with Upcycling Artisans</p>
+        <button onclick="alert('Thank you for your interest in ReCraft!')">Get Started</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About ReCraft</h2>
+        <p>ReCraft is a platform that connects individuals with reusable waste materials to eco-conscious artisans who upcycle them into valuable products.</p>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features">
+        <h2>Our Features</h2>
+
+        <div class="features">
+            <div class="card">
+                <h3>Waste Listing</h3>
+                <p>Easily upload and list reusable waste materials.</p>
+            </div>
+
+            <div class="card">
+                <h3>Find Artisans</h3>
+                <p>Search for upcyclers by location and craft type.</p>
+            </div>
+
+            <div class="card">
+                <h3>Secure Chat</h3>
+                <p>Communicate safely within the platform.</p>
+            </div>
+
+            <div class="card">
+                <h3>Track Transactions</h3>
+                <p>Keep everything transparent and organized.</p>
             </div>
         </div>
     </section>
 
-    <section id="features" class="section features-section">
-        <div class="container">
-            <h2>How ReCraft Transforms Your Craft</h2>
-            <div class="features-grid">
-                <div class="feature-item">
-                    <div class="icon">♻️</div>
-                    <h3>Source Sustainable Materials</h3>
-                    <p>Easily find and connect with local waste generators offering a variety of materials perfect for upcycling.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="icon">🎨</div>
-                    <h3>Showcase Your Creations</h3>
-                    <p>Share your finished masterpieces with a vibrant community and even sell them through our integrated marketplace.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="icon">🌍</div>
-                    <h3>Reduce Waste, Impact the Planet</h3>
-                    <p>Be a part of the solution by diverting valuable materials from landfills and giving them new life.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="icon">💰</div>
-                    <h3>Save Money, Boost Profits</h3>
-                    <p>Access free or low-cost materials, cutting down your production expenses and increasing your margins.</p>
-                </div>
-            </div>
+    <!-- HOW IT WORKS -->
+    <section>
+        <h2>How It Works</h2>
+        <div class="steps">
+            <p>1️⃣ List waste or browse available materials.</p>
+            <p>2️⃣ Connect with artisans or waste providers.</p>
+            <p>3️⃣ Chat and finalize pickup or drop-off.</p>
+            <p>4️⃣ Track transactions inside the app.</p>
         </div>
     </section>
 
-    <section class="section cta-section">
-        <div class="container">
-            <h2>Ready to ReCraft Your World?</h2>
-            <p>Join thousands of eco-conscious artisans making a difference. Download ReCraft today and start creating sustainably!</p>
-            <button class="btn secondary-btn">Get the ReCraft App</button>
-        </div>
+    <!-- CONTACT FORM -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form onsubmit="return sendMessage()">
+            <input id="name" type="text" placeholder="Your Name" required>
+            <input id="email" type="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <p id="response" style="font-weight: bold; margin-top: 10px;"></p>
     </section>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="social-links">
-                <a href="#" target="_blank"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png" alt="Instagram"></a>
-                <a href="#" target="_blank"><img src="https://img.icons8.com/ios-filled/24/ffffff/pinterest.png" alt="Pinterest"></a>
-                <a href="#" target="_blank"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook-new.png" alt="Facebook"></a>
-            </div>
-            <p>&copy; solveIT LLC 2025</p>
-        </div>
+    <footer>
+        &copy; 2025 ReCraft. All Rights Reserved.
     </footer>
+
+    <script>
+        function sendMessage() {
+            const name = document.getElementById("name").value;
+            document.getElementById("response").innerText =
+                "Thank you, " + name + "! We will get back to you shortly.";
+            return false;
+        }
+    </script>
+
 </body>
 </html>
